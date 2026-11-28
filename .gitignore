@@ -1,0 +1,15 @@
+Objects/
+Listings/
+OBJ/
+DebugConfig/
+RTE/
+*.o
+*.d
+*.crf
+*.lnp
+*.lst
+*.map
+*.dep
+*.uvguix.*
+EventRecorderStub.scvd
+JLinkSettings.ini
