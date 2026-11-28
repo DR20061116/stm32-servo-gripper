@@ -1,5 +1,7 @@
 # STM32 三自由度舵机机械爪（蓝牙无线控制）
 
+**STM32 3-DOF Bluetooth Servo Gripper**
+
 ![MCU](https://img.shields.io/badge/MCU-STM32F103C8T6-blue)
 ![Servo](https://img.shields.io/badge/Servo-3--DOF-green)
 ![Link](https://img.shields.io/badge/Wireless-HC--05%20Bluetooth-orange)
