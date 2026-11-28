@@ -44,7 +44,7 @@ flowchart LR
 | 模块 | 信号 | STM32 引脚 |
 |---|---|---|
 | MPU6050 | SCL / SDA | PB10 / PB11（I²C2） |
-| OLED | SCL / SDA | PB12 / PB13 |
+| OLED | SCL / SDA | PB8 / PB9 |
 | 蓝牙 | TX / RX | PA10 / PA9 |
 | 电位器 1/2/3 | 模拟输入 | PA0 / PA1 / PA6 |
 | 按键 | KEY1–KEY3 | PA3 / PA4 / PA5 |
