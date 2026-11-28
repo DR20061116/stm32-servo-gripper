@@ -1,4 +1,4 @@
-# STM32 三自由度舵机机械爪（蓝牙无线控制）
+# 🦿 STM32 三自由度舵机机械爪（蓝牙无线控制）
 
 **STM32 3-DOF Bluetooth Servo Gripper**
 
